@@ -14,7 +14,7 @@ Every time you come back to translate, make sure this box has your branch select
 ## 4. Start translating
 Below the branch selector is a list of folders and files. Click on the folder `i18n`. This folder contains all translation data. Inside you will find a list of files, one for each language. The file `en.yml` is your reference file as it contains a full list of all the strings that need to be translated. Find the file that has your language code and ends in `.yml` and click on it, then click the pencil icon in the upper right-hand corner.
 
-If it doesn't exist, click `Create New File` in the upper right-hand corner. To ensure good translation accuracy, begin by copying and pasting the contents of `en.yml` to the new file.
+If it doesn't exist, click `Create New File` in the upper right-hand corner. To ensure good translation accuracy, begin by copying and pasting the contents of `en.yml` to the new file. At the top, name your file `YourLanugageCode.yml`.
 
 Each line contains a refcode and sometimes a string. If a link looks like this:
 ```yaml
