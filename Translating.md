@@ -25,3 +25,9 @@ title: Foo Bar
 
 ## 5. Saving your work
 If you need to walk away from translating or have finished translating everything, scroll down to where it says Commit Changes. You should see two boxes. In the smaller one, write a brief summary of your changes. For example: `More spanish translations". In the larger box, you can write a more detailed description of what you have done, or you can leave it blank. Click the green Commit Changes button and your changes are saved!
+
+## Important notes
+#### What if I can't translate a certain string?
+Just leave the English translation.
+#### What are these random `%1` in the strings?
+This means that on the actual website, it will be replaced with a value, like a date/time/username/etc... Ask a developer or project administrator if you are unsure of what will be filled in here.
