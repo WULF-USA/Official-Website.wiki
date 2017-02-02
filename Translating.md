@@ -5,6 +5,8 @@ First go to https://github.com and create an account. Then send a message to one
 Go to the Issues tab at the top of the screen and take a look at the list of open translation projects. If your language isn't listed, talk to one of the repository administrators. Once you find a project you would like to start on, click on the issue and on the right-hand side, click Assignee and click your GitHub username (multiple contributors can be assigned to a single issue).
 
 ## 3. Create a branch
+First, find out your language code. If you don't know what it is, see the Important Notes section at the bottom of this article.
+
 Go to the Code tab at the top of your screen and click on the button at the top-left that says `Branch: master`. If a branch called `trans-YourLanguageCode` already exists, click on it. Otherwise, click the box titled 'Find or create a branch' and create a new one called `trans-YourLanguageCode` and press enter. If you don't know what your language code is, ask a project administrator.
 
 Every time you come back to translate, make sure this box has your branch selected and not `master`, otherwise your changes will not be able to be merged in!
