@@ -31,3 +31,5 @@ If you need to walk away from translating or have finished translating everythin
 Just leave the English translation.
 #### What are these random `%1` in the strings?
 This means that on the actual website, it will be replaced with a value, like a date/time/username/etc... Ask a developer or project administrator if you are unsure of what will be filled in here.
+#### What is my language code?
+Look at the issue you assigned yourself to or go to https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes and look in the `639-1` column.
